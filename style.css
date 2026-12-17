@@ -1,0 +1,121 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #6658e8;
+  --dark: #20243b;
+  --background: #f6f7fc;
+  --white: #ffffff;
+  --muted: #858ba0;
+  --border: #e9eaf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: var(--background);
+  color: var(--dark);
+  direction: rtl;
+}
+
+header {
+  background: var(--white);
+  padding: 18px 6%;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h2 {
+  margin: 0;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+main {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #6658e8, #9184f5);
+  color: white;
+  padding: 45px 35px;
+  border-radius: 24px;
+  margin-bottom: 35px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.hero p {
+  font-size: 16px;
+  opacity: .9;
+}
+
+h2 {
+  font-size: 23px;
+}
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.course {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 20px;
+  transition: .2s;
+}
+
+.course:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px #25243b12;
+}
+
+.course h3 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.course p {
+  color: var(--muted);
+}
+
+button {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: var(--muted);
+}
+
+@media(max-width:600px) {
+  .hero {
+    padding: 28px 22px;
+  }
+
+  .hero h1 {
+    font-size: 25px;
+  }
+}
