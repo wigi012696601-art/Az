@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصتي التعليمية</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      color: #202438;
+    }
+    header {
+      background: #fff;
+      padding: 22px;
+      border-bottom: 1px solid #eee;
+      font-size: 23px;
+      font-weight: bold;
+    }
+    main {
+      max-width: 1000px;
+      margin: 35px auto;
+      padding: 20px;
+    }
+    .hero {
+      background: #252b48;
+      color: white;
+      padding: 35px;
+      border-radius: 20px;
+      margin-bottom: 25px;
+    }
+    .hero h1 { font-size: 30px; }
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 18px;
+    }
+    .course {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      border: 1px solid #eee;
+    }
+    .course h3 { margin-top: 0; }
+    .empty { color: #777; }
+  </style>
+</head>
+<body>
+  <header>منصتي التعليمية</header>
+  <main>
+    <section class="hero">
+      <h1>ابدأ رحلتك التعليمية</h1>
+      <p>دورات تعليمية وشروحات واختبارات في مكان واحد.</p>
+    </section>
+    <h2>الدورات التعليمية</h2>
+    <section class="courses">
+      <div class="course">
+        <h3>الدورات</h3>
+        <p class="empty">ستظهر الدورات هنا.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
